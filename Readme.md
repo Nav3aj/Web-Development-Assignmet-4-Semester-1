@@ -33,7 +33,7 @@ This assignment demonstrates the use of:
 ---
 
 ##  Files Included  
-- **quiz.js** – Main JavaScript quiz program  
+- **index.js** – Main JavaScript quiz program  
 - **README.md** – Documentation
 
 ---
@@ -64,3 +64,4 @@ for the B.Tech AI/ML program.
 ---
 
 ### **Thank you!**
+
